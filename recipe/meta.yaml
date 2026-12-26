@@ -3,7 +3,7 @@
 
 package:
   name: r-clustersim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e58d4ee4ca3bbb04e6e5c351d2871acd07b1b3b966b9960b81cd774fb6436746
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
